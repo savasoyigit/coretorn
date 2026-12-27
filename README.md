@@ -35,6 +35,8 @@ Oyunda her an **F1**. Yıldız ver, yaz, kopyala ve [Discord kanalına](https://
 | C | aktif Relic | Tab | silah ekranı |
 | Esc | duraklat, ayarlar | F11, Alt+Enter | tam ekran |
 
+Oyun kolu da çalışır; duraklatma ekranı kolun tuşlarını gösterir.
+
 ## English
 
 A roguelike platform shooter where you build your weapon part by part. This is a test version.
@@ -63,5 +65,7 @@ Press **F1** at any time. Give stars, write, copy, and paste it in the [Discord 
 | E | take, use | F | bomb |
 | C | active Relic | Tab | weapon screen |
 | Esc | pause, settings | F11, Alt+Enter | fullscreen |
+
+Controllers work too; the pause screen shows the controller buttons.
 
 ![Weapon screen](weapon.png)
