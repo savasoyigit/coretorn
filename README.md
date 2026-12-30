@@ -4,7 +4,7 @@
 
 *Eski adı / formerly: The Last Core*
 
-**[⬇ İndir / Download (Windows)](../../releases/latest/download/TheLastCore.zip)**
+**[⬇ İndir / Download (Windows)](../../releases/latest/download/Coretorn.zip)**
 
 [Türkçe](#türkçe) · [English](#english)
 
@@ -15,8 +15,8 @@ Silahını parça parça kurduğun bir roguelike platform oyunu. Bu bir test sü
 ### Nasıl oynanır?
 
 1. Yukarıdaki **İndir** bağlantısına tıkla (yaklaşık 135 MB).
-2. İnen `TheLastCore.zip` dosyasına sağ tıkla, **Tümünü ayıkla** de.
-3. Çıkan klasörde **TheLastCore.exe** dosyasına çift tıkla.
+2. İnen `Coretorn.zip` dosyasına sağ tıkla, **Tümünü ayıkla** de.
+3. Çıkan klasörde **Coretorn.exe** dosyasına çift tıkla.
 
 Kurulum yok. 64 bit Windows 10 ya da 11 yeterli.
 
@@ -46,8 +46,8 @@ A roguelike platform shooter where you build your weapon part by part. This is a
 ### How to play
 
 1. Click the **Download** link above (about 135 MB).
-2. Right-click `TheLastCore.zip` and choose **Extract All**.
-3. Double-click **TheLastCore.exe** in the new folder.
+2. Right-click `Coretorn.zip` and choose **Extract All**.
+3. Double-click **Coretorn.exe** in the new folder.
 
 Nothing to install. Needs 64-bit Windows 10 or 11.
 
